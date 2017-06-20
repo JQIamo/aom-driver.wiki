@@ -4,5 +4,5 @@ This wiki contains documentation for the GaN amplifier compatible version of the
 
 ## Table of Contents
 
-* Test Board Data
+* [[Test Board Data|Test Board Data]]
 * Initial Setup for New AOM Drivers
