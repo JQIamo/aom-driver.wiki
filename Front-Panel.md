@@ -20,4 +20,4 @@ The VCO Frequency input is a non-inverting, unity-gain input with an impedance o
 
 ### Atten. Control
 
-The Atten. Control input is a non-inverting input with an impedance of 10 kOhm. This input is only active when the attenuator control switch is in the "Ext" or "Ext + Int" positions. The voltage applied to this input is divided by 3 before being applied to the attenuator control pin. The absolute maximum rating for the attenuator control pin is 4 V. Therefore, you must ensure that V<sub>ext</sub>/3 + V<sub>int</sub> < 4 V. V<sub>int</sub> is displayed in the Atten. Voltage sub-menu on the LCD display. 
+The Atten. Control input is a non-inverting input with an impedance of 10 kOhm. This input is only active when the attenuator control switch is in the "Ext" or "Ext + Int" positions. The voltage applied to this input is divided by 3 before being applied to the attenuator control pin. The absolute maximum rating for the attenuator control pin is 4 V. Therefore, you must ensure that 0 V <= V<sub>ext</sub>/3 + V<sub>int</sub> < 4 V. V<sub>int</sub> is displayed in the Atten. Voltage sub-menu on the LCD display. 
