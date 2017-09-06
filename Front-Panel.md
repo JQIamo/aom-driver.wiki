@@ -5,8 +5,8 @@ The absolute maximum ratings for the front panel controls are listed below:
 * Digital Input Forward Current: 15 mA.
 * Digital Input Reverse Voltage: 5 V.
 * Analog Input Voltage: |V<sub>ext</sub>| < 25 V.
-* VCO Ctl Voltage: 0 V <= 3*(V<sub>ext</sub> + V<sub>int</sub>) < 15 V.
-    * This rating is given for a typical Minicircuits VCO. **You should confirm the maximum rating for the VCO installed on your driver!**
+* VCO Ctl Voltage: 0 V <= 3*(V<sub>ext</sub> + V<sub>int</sub>) < V<sub>max</sub>.
+    * Here, V<sub>max</sub> is the absolute maximum rating of the frequency tuning pin on the AOM driver's VCO. **You should confirm the maximum rating for the VCO installed on your driver!**
 * Atten Ctl Voltage: 0 V <= V<sub>ext</sub>/3 + V<sub>int</sub> < 4 V.
 
 
