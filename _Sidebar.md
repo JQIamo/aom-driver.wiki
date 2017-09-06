@@ -1,2 +1,5 @@
 * [[Home]]
-    * [[Production Run Data|Production Run Data]]
+    * [[Front Panel|Front Panel]]
+    * [[Initial Setup|Driver Setup]]
+    * [[Production Data|Production Run Data]]
+    * [[Test Board Data|Test Board Data]]
