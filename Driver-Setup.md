@@ -12,7 +12,7 @@ The power amplifier gate bias voltage must be set so that the quiescent current 
  
 ![Quiescent Current Trimpot:](https://github.com/JQIamo/aom-driver/blob/GaN-Amp-Compatible/Docu%20Images/AmpCurrent.JPG)
 
-To set the quiescent current, put the [[RF Output Ctl|Front Panel]] switch in the off position and attach a multimeter or scope to the Idd Monitor BNC (the BNC connector clipped by the bottom of the above figure). Turn on the power amplifier using the [[Amplifier Power|Front Panel]] switch. Verify that 5 green LEDs turn on (one LED should be steady green and the others should turn on in sequence over the course of 1 second) and the red LED turns off. 
+To set the quiescent current, put the [[RF Output Ctl|Front Panel]] switch in the off position and attach a multimeter or scope to the I<sub>dd</sub> Monitor BNC (the BNC connector clipped by the bottom of the above figure). Turn on the power amplifier using the [[Amplifier Power|Front Panel]] switch. Verify that 5 green LEDs turn on (the "No Fault" LED should be steady green and the others should turn on in sequence over the course of about 1 second) and the red LED turns off. The I<sub>dd</sub> Monitor has a sensitivity of about 1 V per Amp of drain current. Adjust R21 until the multimeter attached to I<sub>dd</sub> Monitor reads between 100 mV and 110 mV. Don't worry if you're a few mV outside of this range, the trimpot has hysteresis that makes setting an accurate value for I<sub>dd</sub> challenging.
 
 # User Customization
 
