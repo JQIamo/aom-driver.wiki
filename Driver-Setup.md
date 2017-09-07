@@ -4,7 +4,7 @@ Under construction.
 
 ### Initial Checks
 
-Set the [[Amplifier Power|Front Panel]] switch and the [[RF Output Ctl|Front Panel]] switch to off. Connect a 50 Ohm load to [[RF Out|Front Panel]] and then turn on the mains power to the AOM driver using the rear power switch. You should see one green LED lit on the main board (the "Controller Pwr Okay?" LED); one Green LED lit on the power amplifier board (the "No Fault" LED); and one red LED lit on the power amplifier board (the "Sequencing" LED). If these LEDs are all on, power the amplifiers by setting the [[Amplifier Power|Front Panel]] switch to on. You should see an additional green LED light up on the main board (the "Pre-Amp Ready?" LED). You should also see four green LEDs turn on in 
+Set the [[Amplifier Power|Front Panel]] switch and the [[RF Output Ctl|Front Panel]] switch to off. Connect a 50 Ohm load to [[RF Out|Front Panel]] and then turn on the mains power to the AOM driver using the rear power switch. You should see one green LED lit on the main board (the "Controller Pwr Okay?" LED); one Green LED lit on the power amplifier board (the "No Fault" LED); and one red LED lit on the power amplifier board (the "Sequencing" LED). If these LEDs are all on, power the amplifiers by setting the [[Amplifier Power|Front Panel]] switch to on. You should see an additional green LED light up on the main board (the "Pre-Amp Ready?" LED). You should also see four green LEDs turn on in sequence on the power amplifier board. The "Sequencing" LED should turn off once all the green LEDs on the power amplifier board have turned on.
 
 ### Power Amplifier Quiescent Current
 
