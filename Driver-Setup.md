@@ -2,7 +2,17 @@ Under construction.
 
 # Initial Calibration
 
+### Initial Checks
+
+Set the [[Amplifier Power|Front Panel]] switch and the [[RF Output Ctl|Front Panel]] switch to off. Connect a 50 Ohm load to [[RF Out|Front Panel]] and then turn on the mains power to the AOM driver using the rear power switch. You should see one green LED lit on the main board (the "Controller Pwr Okay?" LED); one Green LED lit on the power amplifier board (the "No Fault" LED); and one red LED lit on the power amplifier board (the "Sequencing" LED). If these LEDs are all on, power the amplifiers by setting the [[Amplifier Power|Front Panel]] switch to on. You should see an additional green LED light up on the main board (the "Pre-Amp Ready?" LED). You should also see four green LEDs turn on in 
+
+### Power Amplifier Quiescent Current
+
+The power amplifier gate bias voltage must be set so that the quiescent current into the amplifier's drain is approximately 100 mA. The gate bias voltage is adjusted using the trimpot R21 (show in the center of the figure below).
+ 
 ![Quiescent Current Trimpot:](https://github.com/JQIamo/aom-driver/blob/GaN-Amp-Compatible/Docu%20Images/AmpCurrent.JPG)
+
+To set the quiescent current, put the [[RF Output Ctl|Front Panel]] switch in the off position and attach a multimeter or scope to the Idd Monitor BNC (the BNC connector clipped by the bottom of the above figure). Turn on the power amplifier using the [[Amplifier Power|Front Panel]] switch. Verify that 5 green LEDs turn on (one LED should be steady green and the others should turn on in sequence over the course of 1 second) and the red LED turns off. 
 
 # User Customization
 
