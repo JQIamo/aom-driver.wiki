@@ -4,7 +4,7 @@ This wiki contains documentation for the GaN amplifier compatible version of the
 
 ## Table of Contents
 
-* [[Diagram of RF Components|RF Chain]]
+* [[Diagram of RF Components|RF Diagram]]
 * [[Front Panel Documentation|Front Panel]]
 * [[Initial Setup for New AOM Drivers|Driver Setup]]
 * [[Production Run Data|Production Run Data]]
