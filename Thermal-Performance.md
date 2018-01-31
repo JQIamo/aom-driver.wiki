@@ -12,3 +12,4 @@ The absolute maximum rating for the HMC1099 amplifier is 85 degrees, so 10 dBm i
 Additional notes:
 * Operating with the box lid removed reduces the temperature by about 5 degrees.
 * The quiescent current at the highest temperature is increased by 5 to 10 mA, which should not strongly adjust the amplifier's performance.
+* All testing was done with the driver horizontal. Better performance might be possible if the driver box was turned on its side.
