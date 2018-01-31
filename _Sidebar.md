@@ -4,3 +4,4 @@
     * [[Initial Setup|Driver Setup]]
     * [[Production Data|Production Run Data]]
     * [[Test Board Data|Test Board Data]]
+    * [[Thermal Performance|Thermal Performance]]
