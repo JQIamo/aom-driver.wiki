@@ -11,3 +11,4 @@ For documentation on prior versions please see the readme for the [master branch
 * [[Initial Setup for New AOM Drivers|Driver Setup]]
 * [[Production Run Data|Production Run Data]]
 * [[Test Board Data|Test Board Data]]
+* [[Thermal Performance|Thermal Performance]]
