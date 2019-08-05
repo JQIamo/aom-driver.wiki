@@ -19,10 +19,15 @@ To set the quiescent current, put the [[RF Output Ctl|Front Panel]] switch in th
 ### Limiting Output Power
 
 Many AOMs and EOMs can be damaged by applying excessive RF power to them. To ensure that low-power AOMs and EOMs cannot be damaged by the RF driver, an inline fixed attenuator can be installed between the pre-amplifier and the power amplifier. Possible positions for the inline attenuator are indicated by red arrows in the figure below.
-![inline attenuator positions:](https://github.com/JQIamo/aom-driver/blob/GaN-Amp-Compatible/Docu%20Images/OutputLimit.jpg)
+
+![inline attenuator positions:](https://github.com/JQIamo/aom-driver/blob/master/Docu%20Images/OutputLimit.jpg)
+
+The DAC voltage output to the VVA can also be restricted by setting a attenuator minimum voltage using the LCD display and rotary encoder. The attenuator minimum setting does not restrict the VVA set voltage in external or summed control modes, so relying on the attenuator minimum is not recommended when using the driver with critical or expensive devices. 
 
 ### VCO Power Output
 
-To reduce harmonic distortion, the VCO has a 3 dB fixed attenuator at its output. This attenuator is labelled RF 6 and is circled in the figure below. 
+To reduce harmonic distortion, the VCO has a 3 dB fixed attenuator at its output. This attenuator is labelled RF 6 and is circled in the figure below.
+
 ![VCO fixed attenuator:](https://github.com/JQIamo/aom-driver/blob/GaN-Amp-Compatible/Docu%20Images/VCO_Attenuator.png)
+
 The power output of the box could be increased by <= 3 dB by replacing RF 6 with a 0 dB attenuator. Alternatively, harmonic distortion could be decreased by increasing the attenuation of RF 6.
