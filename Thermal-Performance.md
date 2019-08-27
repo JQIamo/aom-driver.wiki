@@ -1,8 +1,8 @@
 The AOM driver was designed to operate with a 24 V DC fan, which cools the high power amplifier. However, the fan produces a large amount of acoustic noise, which can cause problems in some laboratory environments. This page contains a few notes on operating the driver with and without the fan.
 
-With the fan operating the GaN amplifier should remain within 10 degrees centigrade of ambient.
+With the fan operating the GaN amplifier should remain within 10 degrees Celsius of ambient.
 
-* Without the fan, at 20 degrees C ambient and the input terminated, the amplifier heatsink stabilized at 50 degrees. 
+* Without the fan, at 20 degrees Celsius ambient and the input terminated, the amplifier heatsink stabilized at 50 degrees. 
 * At 0 dBm input power, the amplifier heatsink stabilized at 54 degrees.
 * When I increased the power to 5 dBm, the amplifier heatsink stabilized at 59 degrees.
 * At 10 dBm input, the amplifier heatsink stabilized at 64 degrees.
